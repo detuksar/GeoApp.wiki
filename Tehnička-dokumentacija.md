@@ -33,8 +33,6 @@
   - [4.4.2. Funckionalnost - Unos zaposlenika i uređivanje njegovih prava](#funkZaposlenik)
   - [4.4.3. Funckionalnost - Unos i ažuriranje geodetskih uređaja](#funkUnos)
   - [4.4.4. Funckionalnost - Naručivanje proizvoda te odobravanje narudžbe](#funkNarucivanje)
-  - [4.4.5. Funckionalnost - Obavještavanje kupca i označavanje robe](#funkObavjestavanje)
-  - [4.4.6. Funckionalnost - Narudžba za servis uređaja](#funkServis)
 ***
 
 <a name="uvod"/>
@@ -339,11 +337,3 @@ Odabire se forma za odobravanje narudžba. Dohvaćaju se sve narudžbe iz baze S
   _Slika 15. Dijagram aktivnosti "Odobravanje narudžbe"_ 
 </div>
 
-<a name="funkObavjestavanje"/>
-
-## 4.4.5 Funckionalnost - Obavještavanje kupca i označavanje robe
-
-
-<a name="funkServis"/>
-
-## 4.4.6 Funckionalnost - Narudžba za servis uređaja
